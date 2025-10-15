@@ -1,0 +1,67 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #599fb0;
+  margin: 0;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+#inpdiv {
+  background: rgb(132, 156, 218);
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  max-width: 380px;
+}
+
+#inpdiv input {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+}
+
+#inpdiv input:focus {
+  border-color: #0078ff;
+  box-shadow: 0 0 3px rgba(0,120,255,0.4);
+}
+
+#savebtn {
+  background-color: #0078ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+#savebtn:hover {
+  background-color: #005fcc;
+}
+
+#plistdiv {
+  justify-content: center;
+  overflow:scroll;
+  height: 200px;
+  width: 100%;
+  margin-top: 20px;
+  display: flex;
+  flex-flow: row;
+ background-color: #96afcb;
+    }   
+#ullist {
+  list-style-type: none;
+ }
